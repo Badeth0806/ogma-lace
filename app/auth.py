@@ -1,8 +1,8 @@
 from flask import Blueprint, render_template, request, redirect, url_for, flash, session
 from .models import User
 from . import db
-
 bp = Blueprint("auth", __name__, url_prefix="/auth")
+
 
 @bp.route("/register", methods=["GET", "POST"])
 def register():
